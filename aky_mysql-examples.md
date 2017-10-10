@@ -1,7 +1,7 @@
 ## Examples
-* Connection
-* Simple query
-* Prepare statement
+* [Connection](#Connection)
+* [Simple query](#simple-query)
+* [Prepare statement](#prepare-statement)
 
 ### Connection
 ```php
@@ -17,7 +17,7 @@ define('DB_PASSWORD', 'password');
 $mysql = new aky_mysql_connection();
 ```
 
-### Simple query.  
+### Simple query
 ```php
 $mysql = new aky_mysql_connection('db_name', 'server', 'user', 'password');
 $mysql->open();
