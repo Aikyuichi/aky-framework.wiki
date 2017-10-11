@@ -9,4 +9,6 @@ app
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|__ aky.mysql.php  
 &nbsp;&nbsp;&nbsp;|__ model  
 &nbsp;&nbsp;&nbsp;|__ views  
+&nbsp;&nbsp;&nbsp;|__ config.php  
+&nbsp;&nbsp;&nbsp;|__ routes.php  
 index.php
