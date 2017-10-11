@@ -2,8 +2,8 @@
 directory structure
 
 ### Directory structure
-app
-|-- controllers
-|-- framework
-|-- model
-|-- views
+app  
+|-- controllers  
+|-- framework  
+|-- model  
+|-- views  
