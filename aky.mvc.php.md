@@ -1,5 +1,5 @@
 ## Content
-directory structure
+Directory structure
 
 ### Directory structure
 app  
@@ -9,6 +9,6 @@ app
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|__ aky.mysql.php  
 &nbsp;&nbsp;&nbsp;|__ model  
 &nbsp;&nbsp;&nbsp;|__ views  
-&nbsp;&nbsp;&nbsp;|__ config.php  
-&nbsp;&nbsp;&nbsp;|__ routes.php  
+&nbsp;&nbsp;&nbsp;|__ config.php (optional)  
+&nbsp;&nbsp;&nbsp;|__ routes.php (optional)  
 index.php
